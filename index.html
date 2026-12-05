@@ -10,6 +10,7 @@
 <meta property="og:description" content="Prefab homes, farmhouses and cabins, installed on your plot. Free estimate in 60 seconds.">
 <meta property="og:image" content="https://axisprefabhomes.com/assets/img/gallery/gallery3.webp">
 <link rel="icon" href="assets/omnispace-icon.png">
+<link rel="preload" as="image" href="assets/projects/wooden-cabin-trailer.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>
@@ -98,6 +99,14 @@ section{padding:64px 0}
 .cmp thead th{background:var(--g);color:#fff;font-family:Poppins}
 .cmp thead th:nth-child(2){background:var(--gold)}
 .cmp td:nth-child(2){font-weight:600;color:var(--g)}
+.real{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}
+.real figure{margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 26px rgba(15,43,29,.15);background:#2a4a38}
+.real figure.big{grid-row:1/3}
+.real img{width:100%;height:100%;object-fit:cover;display:block}
+.real figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;color:#fff;font-weight:600;font-size:.9rem;background:linear-gradient(180deg,transparent,rgba(15,43,29,.9))}
+.real figure:nth-child(4){grid-column:2/4}
+@media(max-width:760px){.real{grid-template-columns:1fr 1fr;grid-template-rows:260px 170px 170px}.real figure.big{grid-column:1/3;grid-row:auto}.real figure:nth-child(4){grid-column:1/3}}
+.ideas-note{font-size:.82rem;color:var(--mut);margin:-18px 0 22px}
 /* gallery */
 .gal{columns:3 260px;column-gap:14px}
 .gal img{width:100%;margin:0 0 14px;border-radius:16px;display:block;break-inside:avoid;box-shadow:0 6px 18px rgba(15,43,29,.1);background:#dfe7e1}
@@ -137,7 +146,7 @@ footer .logo img{height:54px;display:block}
 <nav><div class="wrap">
   <a href="./"><img src="assets/omnispace-logo.webp" alt="Omnispace Prefab Homes"></a>
   <div class="links">
-    <a href="#build">What we build</a><a href="#why">Why prefab</a><a href="#work">Designs</a><a href="#faq">FAQ</a>
+    <a href="#build">What we build</a><a href="#why">Why prefab</a><a href="#real">Real builds</a><a href="#work">Ideas</a><a href="#faq">FAQ</a>
     <a class="btn btn-sun js-quiz" href="axis-prefab/">Free estimate</a>
   </div>
 </div></nav>
@@ -154,10 +163,10 @@ footer .logo img{height:54px;display:block}
     <div class="chips"><span>✓ 60-second estimate</span><span>✓ Custom sizes &amp; layouts</span><span>✓ Steel frame, weather-resistant</span></div>
   </div>
   <div class="collage">
-    <img class="a" src="https://axisprefabhomes.com/assets/img/gallery/gallery3.webp" alt="Modern prefab home design" onerror="this.remove()">
-    <img class="b" src="https://axisprefabhomes.com/assets/img/about/abt1.webp" alt="A-frame prefab cabin design" onerror="this.remove()">
-    <img class="c" src="https://axisprefabhomes.com/assets/img/services/cafe-shop.webp" alt="Prefab cafe cabin design" onerror="this.remove()">
-    <div class="tag"><b>40–60%</b>faster than regular construction*</div>
+    <img class="a" src="assets/projects/wooden-cabin-trailer.webp" alt="Wooden-clad Axis cabin with roof deck, loaded for delivery">
+    <img class="b" src="assets/projects/brick-finish-unit.webp" alt="Brick-finish prefab unit built by Axis">
+    <img class="c" src="assets/projects/interior-bedroom.webp" alt="Finished interior of an Axis prefab unit">
+    <div class="tag"><b>Real builds</b>from the Axis factory, Pune</div>
   </div>
 </div></header>
 
@@ -168,6 +177,18 @@ footer .logo img{height:54px;display:block}
   <div><b>Own</b><span>factory at Maval, Pune</span></div>
 </div></div>
 
+
+<section id="real" style="padding-bottom:20px"><div class="wrap">
+  <div class="kicker">Real Axis builds</div>
+  <h2 class="sh">Made in the factory. Delivered by truck.</h2>
+  <p class="sub">Not stock photos. These are units built at the Axis Prefab Homes factory near Pune.</p>
+  <div class="real">
+    <figure class="big"><img src="assets/projects/dispatch-truck.webp" alt="Finished Axis prefab unit loaded on a truck for delivery" loading="lazy"><figcaption>Loaded and leaving the factory</figcaption></figure>
+    <figure><img src="assets/projects/wooden-cabin-trailer.webp" alt="Wooden-clad cabin with roof deck and stairs" loading="lazy"><figcaption>Wooden-clad cabin with roof deck</figcaption></figure>
+    <figure><img src="assets/projects/brick-finish-unit.webp" alt="Brick-finish prefab unit with grilled windows" loading="lazy"><figcaption>Brick-finish unit, ready to ship</figcaption></figure>
+    <figure><img src="assets/projects/interior-bedroom.webp" alt="Finished interior with wooden ceiling and lights" loading="lazy"><figcaption>Finished inside: ceiling, lights, tiles</figcaption></figure>
+  </div>
+</div></section>
 <section id="build"><div class="wrap">
   <div class="kicker">What we build</div>
   <h2 class="sh">One factory. Every kind of space.</h2>
@@ -207,10 +228,13 @@ footer .logo img{height:54px;display:block}
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="kicker">Designs</div>
-  <h2 class="sh">Styles you can choose from</h2>
-  <p class="sub">Homes, A-frames, container cabins and glass-front offices. Share one you like and get it priced.</p>
+  <div class="kicker">Design ideas</div>
+  <h2 class="sh">Find a style you like</h2>
+  <p class="sub">Homes, A-frames, container cabins and glass-front offices. Share one you like on WhatsApp and get it priced.</p>
+  <p class="ideas-note">Inspiration and concept images. Your structure is made to order.</p>
   <div class="gal">
+    <img src="assets/projects/idea-blue-container.webp" alt="Design idea: two-storey container home with deck" loading="lazy">
+    <img src="assets/projects/idea-green-container-pool.webp" alt="Design idea: container home with pool" loading="lazy">
     <img src="https://axisprefabhomes.com/assets/img/gallery/gallery6.jpg" alt="Prefab villa design" loading="lazy" onerror="this.remove()">
     <img src="https://axisprefabhomes.com/assets/img/gallery/gallery2.webp" alt="Prefab cabin design" loading="lazy" onerror="this.remove()">
     <img src="https://axisprefabhomes.com/assets/img/services/farm-house.webp" alt="Farmhouse design" loading="lazy" onerror="this.remove()">
@@ -255,7 +279,7 @@ footer .logo img{height:54px;display:block}
   <div><span class="logo"><img src="assets/omnispace-logo.webp" alt="Omnispace Prefab Homes"></span>
     <p style="margin-top:12px">Omnispace is the sales and marketing partner of <b>Axis Prefab Homes</b>.</p></div>
   <div><b>Built by Axis Prefab Homes</b><br>Factory: Gat No. 47, Old Mumbai–Pune Highway, near Kanhe Phata, Maval, Pune<br>Office: Chinchwad, Pune<br><a href="https://axisprefabhomes.com" target="_blank" rel="noopener">axisprefabhomes.com</a></div>
-  <div><b>Talk to us</b><br><a class="js-wa" href="#">WhatsApp +91 95396 33566</a><br><br><span style="font-size:.78rem">*Speed figure as stated by Axis Prefab Homes. Pictures show designs offered; your structure is made to your order.</span></div>
+  <div><b>Talk to us</b><br><a class="js-wa" href="#">WhatsApp +91 95396 33566</a><br><br><span style="font-size:.78rem">*Speed figure as stated by Axis Prefab Homes. "Real builds" photos are Axis factory units. "Design ideas" are inspiration images; your structure is made to order.</span></div>
 </div></footer>
 
 <div class="mbar"><a class="btn btn-wa js-wa" href="#">💬 WhatsApp</a><a class="btn btn-sun js-quiz" href="axis-prefab/">Free estimate</a></div>

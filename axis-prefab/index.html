@@ -103,7 +103,9 @@ if (CONFIG.gaId) {
   .tile small{display:block;font-weight:600;color:#FFCF5C;font-size:.75rem}
   .tile.wide{grid-column:1/-1;height:150px}
   .strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}
-  .strip img{flex:0 0 78%;height:200px;object-fit:cover;border-radius:14px;scroll-snap-align:center;background:#dfe5ea}
+  .strip figure{flex:0 0 78%;margin:0;position:relative;height:240px;border-radius:14px;overflow:hidden;scroll-snap-align:center;background:#2a4a38}
+  .strip img{width:100%;height:100%;object-fit:cover;display:block}
+  .strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;color:#fff;font-weight:600;font-size:.88rem;background:linear-gradient(180deg,transparent,rgba(15,43,29,.9))}
   .how{display:grid;gap:10px}
   .how div{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 2px 10px rgba(15,43,29,.06)}
   .how b.n{flex:none;width:34px;height:34px;border-radius:50%;background:#17402A;color:#FFCF5C;display:grid;place-items:center;font-size:1rem}
@@ -132,7 +134,7 @@ if (CONFIG.gaId) {
 
   <section id="intro">
     <div class="hero2">
-      <img class="bg" src="https://axisprefabhomes.com/assets/img/gallery/gallery3.webp" alt="Prefab home design by Axis Prefab Homes" onerror="this.remove()">
+      <img class="bg" src="../assets/projects/wooden-cabin-trailer.webp" alt="Wooden-clad Axis cabin loaded for delivery" onerror="this.remove()">
       <div class="in">
         <span class="badge">FREE ESTIMATE · 60 SECONDS</span>
         <h1>Your prefab home, farmhouse or cabin, <em>built faster than brick.</em></h1>
@@ -145,8 +147,8 @@ if (CONFIG.gaId) {
     <div class="sec-t">What do you want to build?</div>
     <div class="tiles"><button class="tile wide" data-use="home"><img src="https://axisprefabhomes.com/assets/img/services/modular-home.webp" alt="Modular homes by Axis Prefab Homes" loading="lazy" onerror="this.remove()"><span>Modular homes<small>Live in it →</small></span></button><button class="tile " data-use="farm"><img src="https://axisprefabhomes.com/assets/img/services/farm-house.webp" alt="Farmhouses by Axis Prefab Homes" loading="lazy" onerror="this.remove()"><span>Farmhouses<small>Weekend & farm stays →</small></span></button><button class="tile " data-use="cafe"><img src="https://axisprefabhomes.com/assets/img/services/cafe-shop.webp" alt="Cafe & shop cabins by Axis Prefab Homes" loading="lazy" onerror="this.remove()"><span>Cafe & shop cabins<small>Start a business →</small></span></button><button class="tile " data-use="office"><img src="https://axisprefabhomes.com/assets/img/services/CompositeOffice-Cabins.webp" alt="Office cabins by Axis Prefab Homes" loading="lazy" onerror="this.remove()"><span>Office cabins<small>Composite & portable →</small></span></button><button class="tile " data-use="staff"><img src="https://axisprefabhomes.com/assets/img/services/portable-office.webp" alt="Site & staff cabins by Axis Prefab Homes" loading="lazy" onerror="this.remove()"><span>Site & staff cabins<small>Labour, security rooms →</small></span></button></div>
 
-    <div class="sec-t">Designs we build</div>
-    <div class="strip"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery1/gallery1.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery1/gallery2.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery1/gallery3.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery1/gallery4.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery1.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery2.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery3.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery4.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery5.webp" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"><img src="https://axisprefabhomes.com/assets/img/gallery/gallery6.jpg" alt="Axis Prefab Homes project" loading="lazy" onerror="this.remove()"></div>
+    <div class="sec-t">Real builds from the Axis factory</div>
+    <div class="strip"><figure><img src="../assets/projects/dispatch-truck.webp" alt="Loaded and leaving the factory" loading="lazy"><figcaption>Loaded and leaving the factory</figcaption></figure><figure><img src="../assets/projects/wooden-cabin-trailer.webp" alt="Wooden-clad cabin with roof deck" loading="lazy"><figcaption>Wooden-clad cabin with roof deck</figcaption></figure><figure><img src="../assets/projects/brick-finish-unit.webp" alt="Brick-finish unit, ready to ship" loading="lazy"><figcaption>Brick-finish unit, ready to ship</figcaption></figure><figure><img src="../assets/projects/interior-bedroom.webp" alt="Finished inside: ceiling, lights, tiles" loading="lazy"><figcaption>Finished inside: ceiling, lights, tiles</figcaption></figure></div>
     <a class="btn btn-ghost" href="https://axisprefabhomes.com/gallery.php" target="_blank" rel="noopener" style="margin-top:0">See more designs on axisprefabhomes.com</a>
 
     <div class="sec-t">How it works</div>
